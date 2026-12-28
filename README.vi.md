@@ -9,7 +9,7 @@ Chuông cửa chạy pin, có đàm thoại 2 chiều, làm riêng cho một ng�
 
 Đây là dự án cá nhân, làm trong khoảng tháng 11–12/2026.
 
-**Ai làm phần nào:** tôi đặt yêu cầu, chọn phương án, mua linh kiện, hàn và lắp ráp, đo đạc, thử ngoài thực địa và lắp đặt. Firmware, script KiCad, sơ đồ và tài liệu phần lớn do trợ lý AI (Claude) viết, dựa trên yêu cầu, log và kết quả thử của tôi.
+**Ai làm phần nào:** tác giả đặt yêu cầu, chọn phương án, mua linh kiện, hàn và lắp ráp, đo đạc, thử ngoài thực địa và lắp đặt. Firmware, script KiCad, sơ đồ và tài liệu phần lớn do trợ lý AI (Claude) viết, dựa trên yêu cầu, log và kết quả thử của tác giả.
 
 ![Kiến trúc hệ thống](docs/images/system-architecture.png)
 
@@ -34,15 +34,11 @@ Chuông cửa chạy pin, có đàm thoại 2 chiều, làm riêng cho một ng�
 
 **Vỏ hộp:**
 - Hộp polycarbonate 265×185×95 mm gắn trên cột cổng.
-- Tấm che bằng mica đúc 2,8 mm cắt laser, giữ bằng 6 ke L inox. Kích thước tấm che tính theo góc mưa tạt 30°/45°/60° để lưới loa luôn khô.
+- Tấm che bằng mica đúc 2,8 mm cắt laser, giữ bằng ke chữ L. Kích thước tấm che tính theo góc mưa tạt 30°/45°/60° để lưới loa luôn khô.
 
 **Sơ đồ nguyên lý:** vẽ bằng KiCad, sinh từ script Python.
 - Xem [khối cổng](docs/schematics/door-unit.pdf) và [khối trong nhà](docs/schematics/indoor-unit.pdf).
 - Sơ đồ khối cổng là bản 1. Sau đó module được thay từ WROOM-32E sang WROOM-32UE (cùng chân) gắn anten rời.
-
-| Bố trí hộp (hình chiếu cạnh và mặt trước, nét đỏ là mưa tạt) | Mô hình lắp ráp 3D (tách rời, three.js) |
-|---|---|
-| ![Bố trí hộp](docs/images/enclosure-layout.png) | ![Mô hình 3D](docs/images/door-unit-3d.png) |
 
 ## Ảnh thật sau khi lắp
 
@@ -92,7 +88,7 @@ Chuông cửa chạy pin, có đàm thoại 2 chiều, làm riêng cho một ng�
 
 - **Dùng hằng ngày từ tháng 12/2026.**
 - **Còn làm tiếp:**
-  - Mic khối Nhà bếp nghe bị ù. Bản ghi âm cho thấy âm trên 500 Hz yếu hơn mic cổng khoảng 12–15 dB, nên tôi nghi đường âm thanh tới mic chứ không phải mạch.
+  - Mic khối Nhà bếp nghe bị ù. Bản ghi âm cho thấy âm trên 500 Hz yếu hơn mic cổng khoảng 12–15 dB, nên nhiều khả năng lỗi ở đường âm thanh tới mic chứ không phải ở mạch.
   - Lưu lịch sử cuộc gọi lên Google Sheets đang dự định làm.
   - Cần đo lại dòng ngủ với module mới.
 
@@ -116,7 +112,7 @@ Chuông cửa chạy pin, có đàm thoại 2 chiều, làm riêng cho một ng�
 ## Repo này có gì
 
 ```
-docs/images/       sơ đồ kiến trúc, bố trí hộp, ảnh mô hình 3D
+docs/images/       sơ đồ kiến trúc hệ thống
 docs/schematics/   sơ đồ nguyên lý KiCad (PDF)
 docs/photos/       ảnh thật các khối sau khi lắp
 ```

@@ -4,7 +4,7 @@
 
 A battery-powered doorbell with two-way voice, custom-built for a family home: a weatherproof gate unit on a pillar, two indoor units, and a gateway that records every call, transcribes it and sends it to Telegram. A personal project, November–December 2026.
 
-**Who did what:** I set the requirements, chose between design options, sourced the parts, soldered and assembled the units, took the measurements, ran the field tests and installed the system. The firmware, KiCad scripts, diagrams and documentation were written largely by an AI coding assistant (Claude) working from my requirements, logs and test results.
+**Who did what:** the author set the requirements, chose between design options, sourced the parts, soldered and assembled the units, took the measurements, ran the field tests and installed the system. The firmware, KiCad scripts, diagrams and documentation were written largely by an AI coding assistant (Claude), working from the author's requirements, logs and test results.
 
 ![System architecture](docs/images/system-architecture.png)
 
@@ -27,17 +27,11 @@ A battery-powered doorbell with two-way voice, custom-built for a family home: a
 
 **Enclosure:**
 - Polycarbonate box (265×185×95 mm) mounted on the gate pillar.
-- A hood of laser-cut 2.8 mm cast acrylic held by six stainless L-brackets. It was sized with a rain-angle study (30°/45°/60°) so the speaker grille stays dry.
+- A hood of laser-cut 2.8 mm cast acrylic held by L-brackets. It was sized with a rain-angle study (30°/45°/60°) so the speaker grille stays dry.
 
 **Schematics:** drawn in KiCad, generated from Python scripts.
 - [Gate unit](docs/schematics/door-unit.pdf) and [indoor unit](docs/schematics/indoor-unit.pdf).
 - The gate schematic is rev 1. The module was later swapped from WROOM-32E to the pin-compatible WROOM-32UE with an external antenna.
-
-| Enclosure layout (side and front views, rain lines in red) | 3D assembly model (exploded view, three.js) |
-|---|---|
-| ![Enclosure layout](docs/images/enclosure-layout.png) | ![3D model](docs/images/door-unit-3d.png) |
-
-*Figure labels are in Vietnamese.*
 
 ## Installed units
 
@@ -87,7 +81,7 @@ A battery-powered doorbell with two-way voice, custom-built for a family home: a
 
 - **In daily use since December 2026.**
 - **Open items:**
-  - The kitchen unit's mic sounds muffled. The recording shows it about 12–15 dB weaker above 500 Hz than the gate mic, so I suspect the mic's acoustic path, not the electronics.
+  - The kitchen unit's mic sounds muffled. The recording shows it about 12–15 dB weaker above 500 Hz than the gate mic, which points to the mic's acoustic path, not the electronics.
   - Logging call history to Google Sheets is planned.
   - Sleep current still needs re-measuring with the new module.
 
@@ -111,7 +105,7 @@ A battery-powered doorbell with two-way voice, custom-built for a family home: a
 ## Repository contents
 
 ```
-docs/images/       architecture diagram, enclosure layout, 3D model render
+docs/images/       system architecture diagram
 docs/schematics/   KiCad schematics (PDF)
 docs/photos/       photos of the installed units
 ```
