@@ -2,12 +2,14 @@
 
 [English](README.md) · **Tiếng Việt**
 
-Chuông cửa chạy pin, có đàm thoại 2 chiều, tự thiết kế và làm từ đầu cho một ngôi nhà ở quê. Hệ thống gồm:
+Chuông cửa chạy pin, có đàm thoại 2 chiều, làm riêng cho một ngôi nhà ở quê. Hệ thống gồm:
 - 1 khối cổng chống mưa gắn trên cột;
 - 2 khối trong nhà;
 - 1 gateway ghi âm mọi cuộc gọi, chuyển thành chữ và gửi lên Telegram.
 
-Tôi tự làm hết từ thiết kế, lắp ráp, thử nghiệm tới lắp đặt, trong khoảng tháng 11–12/2026.
+Đây là dự án cá nhân, làm trong khoảng tháng 11–12/2026.
+
+**Ai làm phần nào:** tôi đặt yêu cầu, chọn phương án, mua linh kiện, hàn và lắp ráp, đo đạc, thử ngoài thực địa và lắp đặt. Firmware, script KiCad, sơ đồ và tài liệu phần lớn do trợ lý AI (Claude) viết, dựa trên yêu cầu, log và kết quả thử của tôi.
 
 ![Kiến trúc hệ thống](docs/images/system-architecture.png)
 
@@ -99,11 +101,11 @@ Tôi tự làm hết từ thiết kế, lắp ráp, thử nghiệm tới lắp �
 1. **Tầm sóng trên giấy khác tầm sóng xuyên tường.** Đường tới bếp hỏng ở thực địa. Cách sửa là đổi kiến trúc chứ không phải chỉnh một thông số: chuyển tiếp qua Phòng khách, cộng anten rời được thêm khoảng 20 dB.
 2. **ESP-NOW và Wi-Fi phải chung một kênh.** Ngày đầu "khối trong nhà không reo" được sửa bằng cách cố định kênh router.
 3. **Khoanh vùng trước khi kết luận.**
-   - Lúc đầu tôi đổ lỗi cho mạch nạp USB-UART khi không nạp được code.
+   - Lúc đầu mạch nạp USB-UART bị nghi oan khi không nạp được code.
    - Đo từng phần riêng thì ra lỗi thật: chân RX0 của module chập 3V3 (khoảng 4,5 Ω), nhiều khả năng do từng khò lại.
 4. **Thiết kế cho thứ tự cấp điện.**
    - Sau một lần cúp điện, các board khởi động trước router nên không bật lại được trang web.
-   - Bản sửa đang triển khai: phần mạng tự thử nối lại mỗi khi board rảnh.
+   - Bản sửa đã cài lên board: phần mạng tự thử nối lại mỗi khi board rảnh.
 5. **Âm học quan trọng ngang code.**
    - Bản ghi âm của gateway biến lỗi mic Nhà bếp thành số đo được: so phổ thay vì chỉ nói "nghe vang".
    - Cách bố trí hộp quyết định loa cổng có sống được qua mùa mưa hay không.

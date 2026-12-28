@@ -2,7 +2,9 @@
 
 **English** · [Tiếng Việt](README.vi.md)
 
-A battery-powered doorbell with two-way voice, built from scratch for a family home: a weatherproof gate unit on a pillar, two indoor units, and a gateway that records every call, transcribes it and sends it to Telegram. Designed, built, tested and installed solo, November–December 2026.
+A battery-powered doorbell with two-way voice, custom-built for a family home: a weatherproof gate unit on a pillar, two indoor units, and a gateway that records every call, transcribes it and sends it to Telegram. A personal project, November–December 2026.
+
+**Who did what:** I set the requirements, chose between design options, sourced the parts, soldered and assembled the units, took the measurements, ran the field tests and installed the system. The firmware, KiCad scripts, diagrams and documentation were written largely by an AI coding assistant (Claude) working from my requirements, logs and test results.
 
 ![System architecture](docs/images/system-architecture.png)
 
@@ -94,11 +96,11 @@ A battery-powered doorbell with two-way voice, built from scratch for a family h
 1. **Radio range on paper isn't range through walls.** The kitchen link failed in the field, and the fix was architectural, not a stronger setting: relaying through the living room, plus an external antenna worth about 20 dB.
 2. **ESP-NOW and Wi-Fi must share one channel.** Pinning the router to a fixed channel fixed "units don't ring" on day one.
 3. **Isolate before concluding.**
-   - I first blamed the USB-UART adapter for a board that wouldn't flash.
+   - The USB-UART adapter was blamed at first for a board that wouldn't flash.
    - Measuring each part on its own showed the real fault: the module's RX0 pin was shorted to 3V3 (about 4.5 Ω), most likely damaged by hot-air rework.
 4. **Design for the order things power up.**
    - After a power cut, boards booted before the router and never brought their web pages back.
-   - The fix, now rolling out: network services retry quietly whenever the unit is idle.
+   - The fix, now deployed: network services retry quietly whenever the unit is idle.
 5. **Acoustics matter as much as code.**
    - The gateway's call recording made the kitchen-mic problem measurable: a spectrum comparison instead of "it sounds echoey".
    - Enclosure layout decided whether the gate speaker survives rain.
