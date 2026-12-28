@@ -37,6 +37,12 @@ A battery-powered doorbell with two-way voice, built from scratch for a family h
 
 *Figure labels are in Vietnamese.*
 
+## Installed units
+
+| Gate unit | Living-room unit | Kitchen unit |
+|---|---|---|
+| ![Gate unit](docs/photos/gate-unit.jpg) | ![Living-room unit](docs/photos/living-room-unit.jpg) | ![Kitchen unit](docs/photos/kitchen-unit.jpg) |
+
 ## Firmware and cloud
 
 - **Arduino-ESP32 core 3.3, C++.**
@@ -105,7 +111,7 @@ A battery-powered doorbell with two-way voice, built from scratch for a family h
 ```
 docs/images/       architecture diagram, enclosure layout, 3D model render
 docs/schematics/   KiCad schematics (PDF)
-docs/photos/       photos of the real build (to be added)
+docs/photos/       photos of the installed units
 ```
 
 Source code and build files are kept private. This repository is a project overview.

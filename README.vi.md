@@ -42,6 +42,12 @@ Tôi tự làm hết từ thiết kế, lắp ráp, thử nghiệm tới lắp �
 |---|---|
 | ![Bố trí hộp](docs/images/enclosure-layout.png) | ![Mô hình 3D](docs/images/door-unit-3d.png) |
 
+## Ảnh thật sau khi lắp
+
+| Khối cổng | Khối Phòng khách | Khối Nhà bếp |
+|---|---|---|
+| ![Khối cổng](docs/photos/gate-unit.jpg) | ![Khối Phòng khách](docs/photos/living-room-unit.jpg) | ![Khối Nhà bếp](docs/photos/kitchen-unit.jpg) |
+
 ## Firmware và cloud
 
 - **Arduino-ESP32 core 3.3, C++.**
@@ -110,7 +116,7 @@ Tôi tự làm hết từ thiết kế, lắp ráp, thử nghiệm tới lắp �
 ```
 docs/images/       sơ đồ kiến trúc, bố trí hộp, ảnh mô hình 3D
 docs/schematics/   sơ đồ nguyên lý KiCad (PDF)
-docs/photos/       ảnh thật của sản phẩm (sẽ bổ sung)
+docs/photos/       ảnh thật các khối sau khi lắp
 ```
 
 Mã nguồn và file build để riêng tư. Repo này chỉ giới thiệu tổng quan dự án.
